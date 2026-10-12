@@ -1,0 +1,20 @@
+# Secrets. Never commit a real one.
+.env
+.env.local
+*.key
+
+# Working files: screenshots, raw generated clips, scratch output.
+# Finished sites in scrollcraft/builds/ ARE committed.
+scrollcraft/lab/
+**/lab/
+**/out/
+
+# Node
+node_modules/
+package-lock.json
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
