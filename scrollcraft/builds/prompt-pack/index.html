@@ -80,7 +80,6 @@ html.js:not(.rm) [data-fade]{opacity:0}
 .hero-copy{display:grid;gap:20px;align-content:start}
 
 .hero h1{font-size:clamp(40px,10.5vw,112px);text-shadow:0 4px 40px rgba(60,20,90,.25)}
-.hero h1 .kw{filter:drop-shadow(0 6px 24px rgba(255,255,255,.35))}
 .hero .sub{font-size:clamp(17px,2vw,20px);max-width:520px;text-shadow:0 1px 2px rgba(40,15,70,.5),0 2px 20px rgba(40,15,70,.55)}
 .hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
 .price-pill{font-size:15px}
@@ -109,7 +108,7 @@ html.js:not(.rm) [data-fade]{opacity:0}
 @keyframes spin{to{transform:rotate(360deg)}}
 
 @media(min-width:1000px){.hero{align-items:center;padding-top:90px}.hero-inner{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;gap:40px}.hero h1{font-size:clamp(58px,5.4vw,88px)}.stage{height:min(560px,60vh)}.laptop{width:100%}}
-.photo .kw{background-image:linear-gradient(100deg,#FF8FA6 0%,#F59AD9 45%,#B9A2FF 100%)}
+.photo .kw{background-image:linear-gradient(100deg,#FFF4F7 0%,#FFC2D8 45%,#EBD3FF 100%);-webkit-text-stroke:.6px rgba(255,255,255,.55);filter:drop-shadow(0 2px 4px rgba(30,6,60,.6)) drop-shadow(0 0 18px rgba(255,106,170,.75))}
 
 /* ===== 2 PAIN ===== */
 .pain{background:linear-gradient(180deg,#f7eef4 0%,#fde9e2 50%,#f3e8fb 100%);background-size:100% 200%}
@@ -257,7 +256,7 @@ footer{background:#1a1626;color:#d9d4ea;padding:40px 0 calc(110px + env(safe-are
 @media(min-width:900px){.sticky-buy{display:none}}
 
 html.rm *{animation:none!important;transition:none!important}
-html.rm .photo .kw{filter:drop-shadow(0 2px 18px rgba(40,10,70,.5))}
+html.rm .photo .kw{filter:drop-shadow(0 2px 4px rgba(30,6,60,.6)) drop-shadow(0 0 18px rgba(255,106,170,.75))}
 </style>
 </head>
 <body>
@@ -596,7 +595,7 @@ html.rm .photo .kw{filter:drop-shadow(0 2px 18px rgba(40,10,70,.5))}
   function blurIn(el,opts){
     var w=el.querySelectorAll('.w');
     return gsap.to(w,Object.assign({opacity:1,filter:'blur(0px)',y:0,duration:.75,ease:EASE,stagger:.075,
-      onComplete:function(){w.forEach(function(x){x.style.filter=(x.classList.contains('kw')&&x.closest('.photo'))?'drop-shadow(0 2px 18px rgba(40,10,70,.5))':'none';});}},opts||{}));
+      onComplete:function(){w.forEach(function(x){x.style.filter=(x.classList.contains('kw')&&x.closest('.photo'))?'drop-shadow(0 2px 4px rgba(30,6,60,.6)) drop-shadow(0 0 18px rgba(255,106,170,.75))':'none';});}},opts||{}));
   }
   /* every split heading blurs in when it enters, except hero (handled in intro) */
   document.querySelectorAll('[data-split]').forEach(function(el){
