@@ -63,3 +63,4 @@ If you want to see what a filled-in table looks like, and which shapes tend to
 collide, read `EXAMPLES.md` in the scroll-craft repository. Treat it as
 illustration only: those rows are somebody else's builds and they do **not**
 constrain yours.
+| prompt-pack | single-scroll product launch | floating glass pill nav | laptop floating in cloud layers over photo sky | hero, pinned focus band, 3D file card, steps + typing terminal, 3D carousel, dealt cards, iris price, FAQ, sky dolly CTA | sky dolly-in CTA + footer | scroll-driven focus band ("No designer. No camera. No timeline.") | pastel sky, glass, coral to violet | GSAP |
