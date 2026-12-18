@@ -3,7 +3,7 @@
 Sales page for the whole Ministry Studio 3 kit (32 skills, HyperFrames, Remotion, Blender, SEO, publishing), replacing the handoff-only offer. Built from the prompt-pack page; same look and motion.
 
 - Examples play from Google Drive in a lightbox (`data-vid` = Drive file id). A Drive video only plays and shows a thumbnail when its sharing is "Anyone with the link".
-- 12 shorts (all owner-owned) in the 3D carousel, 4 long-form pieces in the grid. Edit the lists in the page or swap ids.
+- 14 shorts in the 3D carousel, 6 long-form pieces in the grid. Edit the lists in the page or swap ids.
 
 ## Still to fill
 - `[CHECKOUT LINK]` (5 buy buttons)
